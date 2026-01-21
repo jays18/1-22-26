@@ -1,0 +1,3242 @@
+/bin/sh: 1: /home/qwerty/AirAware/airenv/bin/python3: not found
+/bin/sh: 1: /home/qwerty/AirAware/airenv/bin/python3: not found
+/bin/sh: 1: /home/qwerty/AirAware/airenv/bin/python3: not found
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 5485
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 22.0 (std 10.320272278092858)
+  pm10: 25.0 (std 11.624081090135121)
+  co_ppm: 4.429645525009939 (std 0.7098573955875639)
+  ppm135: 3.7611584785456462 (std 7.690580738223572)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 5751
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 23.809701492537314 (std 10.587294111192977)
+  pm10: 25.955223880597014 (std 11.774539358369807)
+  co_ppm: 4.484342364187952 (std 0.7125214846092504)
+  ppm135: 3.5384414702112315 (std 7.743558468986277)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 5978
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 22.026262626262625 (std 10.323818653301354)
+  pm10: 23.74949494949495 (std 11.44422069060654)
+  co_ppm: 4.70869361547859 (std 0.7376299653906293)
+  ppm135: 3.0176457649142883 (std 7.874247825184721)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 6243
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 19.53421052631579 (std 10.032863190069465)
+  pm10: 21.326315789473686 (std 11.154099776750158)
+  co_ppm: 5.314473190133427 (std 0.9000213504151071)
+  ppm135: 1.9976039323212642 (std 8.156309885194528)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 6509
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 21.290448343079923 (std 10.2282469739785)
+  pm10: 23.461988304093566 (std 11.405698648667634)
+  co_ppm: 5.612349446082441 (std 1.0151519928995743)
+  ppm135: 1.5149070699739517 (std 8.30101589034363)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 6776
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 19.696055684454755 (std 10.048887874619064)
+  pm10: 22.03248259860789 (std 11.230427002573434)
+  co_ppm: 5.814018099709449 (std 1.101541821704321)
+  ppm135: 1.225249887444261 (std 8.391097335863895)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 7037
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 18.345559845559844 (std 9.927861949010223)
+  pm10: 20.76898326898327 (std 11.098777313343678)
+  co_ppm: 5.960577097488513 (std 1.1676031418507637)
+  ppm135: 1.0383371087490223 (std 8.450473146677387)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 7302
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 17.381528312259483 (std 9.859436071522252)
+  pm10: 19.864760857614073 (std 11.01842980878805)
+  co_ppm: 6.044524424358949 (std 1.2064865498918282)
+  ppm135: 0.9020707695231697 (std 8.494362820674139)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 7568
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 16.50167865707434 (std 9.8103587042726)
+  pm10: 18.938129496402876 (std 10.948399303504658)
+  co_ppm: 6.099756344650543 (std 1.2324398437848976)
+  ppm135: 0.7994096833767472 (std 8.527758863023394)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 7829
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 15.560528559249788 (std 9.772214609606142)
+  pm10: 17.867007672634273 (std 10.883283634158635)
+  co_ppm: 6.149141807351252 (std 1.2558773988580898)
+  ppm135: 0.7211481259740068 (std 8.5534059581994)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8094
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 14.670624281884335 (std 9.74994708375092)
+  pm10: 16.826120260436614 (std 10.836549213841085)
+  co_ppm: 6.1972445764614665 (std 1.2789044184657337)
+  ppm135: 0.6579644981892083 (std 8.574229615517229)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8319
+Resampled rows: 133
+Last data timestamp used for persistence: 2026-01-14 03:00:00+00:00
+  pm25: 13.94358251057828 (std 9.741778379014525)
+  pm10: 15.94851904090268 (std 10.809976021325928)
+  co_ppm: 6.240825847366195 (std 1.2999270921686648)
+  ppm135: 0.6133989637137427 (std 8.588980056883953)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8476
+Resampled rows: 189
+Last data timestamp used for persistence: 2026-01-16 11:00:00+00:00
+  pm25: 130.656050955414 (std 45.09124768751047)
+  pm10: 140.89171974522293 (std 48.71516572947938)
+  co_ppm: 7.06136262418826 (std 1.4856443338611303)
+  ppm135: 2.220070447889272 (std 7.304806380666522)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8742
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 132.0 (std 55.25441145440197)
+  pm10: 142.0 (std 59.69255571570558)
+  co_ppm: 6.900174644991996 (std 1.4116645058347241)
+  ppm135: 1.8495476171148937 (std 6.530185872374362)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 8837
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 129.35416666666666 (std 54.651637047164336)
+  pm10: 139.82291666666666 (std 59.1980673277426)
+  co_ppm: 7.002281885656363 (std 1.4327808782401532)
+  ppm135: 1.8012691501902458 (std 6.53522385759616)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9036
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 85.27118644067797 (std 46.26563142680113)
+  pm10: 95.54237288135593 (std 50.65376576095716)
+  co_ppm: 7.0075397926117935 (std 1.4338991948076771)
+  ppm135: 1.7943422434449587 (std 6.535952230763256)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9302
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 72.8698752228164 (std 44.60932235557363)
+  pm10: 84.02317290552584 (std 49.00999393024028)
+  co_ppm: 6.991418990851759 (std 1.4304798966247776)
+  ppm135: 1.741056969678765 (std 6.541601581058537)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9568
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 67.36638452237001 (std 43.994455551835436)
+  pm10: 79.26360338573156 (std 48.414610941374555)
+  co_ppm: 6.970825678073519 (std 1.4261530474897413)
+  ppm135: 1.7111711590521492 (std 6.544805944619383)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9833
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 64.39652014652015 (std 43.69506572956277)
+  pm10: 76.5467032967033 (std 48.097845574555485)
+  co_ppm: 6.935565050669526 (std 1.4188526283695897)
+  ppm135: 1.6955766519201794 (std 6.546488202509385)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9835
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 64.38792314730101 (std 43.69423272118121)
+  pm10: 76.53796889295516 (std 48.09685479584837)
+  co_ppm: 6.935360701909003 (std 1.4188107209775698)
+  ppm135: 1.6957392078930809 (std 6.546470630689692)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9835
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 64.38792314730101 (std 43.69423272118121)
+  pm10: 76.53796889295516 (std 48.09685479584837)
+  co_ppm: 6.935360701909003 (std 1.4188107209775698)
+  ppm135: 1.6957392078930809 (std 6.546470630689692)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9835
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 64.38792314730101 (std 43.69423272118121)
+  pm10: 76.53796889295516 (std 48.09685479584837)
+  co_ppm: 6.935360701909003 (std 1.4188107209775698)
+  ppm135: 1.6957392078930809 (std 6.546470630689692)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9835
+Resampled rows: 190
+Last data timestamp used for persistence: 2026-01-16 12:00:00+00:00
+  pm25: 64.38792314730101 (std 43.69423272118121)
+  pm10: 76.53796889295516 (std 48.09685479584837)
+  co_ppm: 6.935360701909003 (std 1.4188107209775698)
+  ppm135: 1.6957392078930809 (std 6.546470630689692)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 9890
+Resampled rows: 191
+Last data timestamp used for persistence: 2026-01-16 13:00:00+00:00
+  pm25: 54.5 (std 41.398741684606655)
+  pm10: 69.0 (std 46.135884538788396)
+  co_ppm: 1.0054945722601596 (std 2.3229967917216605)
+  ppm135: 0.9273446027757116 (std 6.036866912712226)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10122
+Resampled rows: 191
+Last data timestamp used for persistence: 2026-01-16 13:00:00+00:00
+  pm25: 55.87179487179487 (std 41.47389562158337)
+  pm10: 68.75213675213675 (std 46.11765909343728)
+  co_ppm: 18.242638376447225 (std 5.24706800055223)
+  ppm135: 13.992223985528017 (std 7.015624893335653)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10389
+Resampled rows: 191
+Last data timestamp used for persistence: 2026-01-16 13:00:00+00:00
+  pm25: 55.9061876247505 (std 41.475842862828756)
+  pm10: 68.57684630738522 (std 46.104854974290944)
+  co_ppm: 19.36837927679678 (std 5.694091037560509)
+  ppm135: 13.396299311599329 (std 6.884609890715764)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10394
+Resampled rows: 191
+Last data timestamp used for persistence: 2026-01-16 13:00:00+00:00
+  pm25: 55.92292490118577 (std 41.47679160341757)
+  pm10: 68.58695652173913 (std 46.105591560881706)
+  co_ppm: 19.38105409620629 (std 5.699135484126522)
+  ppm135: 13.382567549615723 (std 6.881662917408425)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10394
+Resampled rows: 191
+Last data timestamp used for persistence: 2026-01-16 13:00:00+00:00
+  pm25: 55.92292490118577 (std 41.47679160341757)
+  pm10: 68.58695652173913 (std 46.105591560881706)
+  co_ppm: 19.38105409620629 (std 5.699135484126522)
+  ppm135: 13.382567549615723 (std 6.881662917408425)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10394
+Resampled rows: 191
+Last data timestamp used for persistence: 2026-01-16 13:00:00+00:00
+  pm25: 55.92292490118577 (std 41.47679160341757)
+  pm10: 68.58695652173913 (std 46.105591560881706)
+  co_ppm: 19.38105409620629 (std 5.699135484126522)
+  ppm135: 13.382567549615723 (std 6.881662917408425)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10394
+Resampled rows: 191
+Last data timestamp used for persistence: 2026-01-16 13:00:00+00:00
+  pm25: 55.92292490118577 (std 41.47679160341757)
+  pm10: 68.58695652173913 (std 46.105591560881706)
+  co_ppm: 19.38105409620629 (std 5.699135484126522)
+  ppm135: 13.382567549615723 (std 6.881662917408425)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10562
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 22.023809523809526 (std 39.394510969693066)
+  pm10: 26.172619047619047 (std 43.745578245442374)
+  co_ppm: 6.864686713354377 (std 5.221499846119851)
+  ppm135: 1.6570362617052918 (std 6.493210632945767)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 10827
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 21.494226327944574 (std 39.41513802703622)
+  pm10: 24.381062355658198 (std 43.812827917169315)
+  co_ppm: 6.669044534717324 (std 5.228309027491959)
+  ppm135: 1.328447553927161 (std 6.525730350364363)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 11094
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 20.577142857142857 (std 39.452514000673325)
+  pm10: 23.672857142857143 (std 43.84140244855573)
+  co_ppm: 6.881877485834939 (std 5.220951165839083)
+  ppm135: 1.278960847872396 (std 6.53081854692462)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 11360
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 20.32919254658385 (std 39.46297920385744)
+  pm10: 23.159420289855074 (std 43.86282186586367)
+  co_ppm: 7.787519571063777 (std 5.203448905613272)
+  ppm135: 3.1081991500169797 (std 6.3765964628790455)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 11554
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 20.168518518518518 (std 39.46984243945786)
+  pm10: 22.892592592592592 (std 43.87418644664481)
+  co_ppm: 7.902789868988138 (std 5.202832855694453)
+  ppm135: 3.4089812373206225 (std 6.358080748236466)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 11782
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 18.694136291600636 (std 39.53581432250944)
+  pm10: 21.17591125198098 (std 43.95110598625759)
+  co_ppm: 7.634154189701612 (std 5.204833868750833)
+  ppm135: 3.092256259497785 (std 6.377632938276852)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12047
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 17.209561231172234 (std 39.60767701639722)
+  pm10: 19.548788474132287 (std 44.030067519580015)
+  co_ppm: 7.411736692013484 (std 5.207988202758924)
+  ppm135: 255597144.9435644 (std 96606637.92258635)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12125
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 17.445482866043612 (std 39.5958936670083)
+  pm10: 19.786915887850466 (std 44.01814473958593)
+  co_ppm: 7.359606975821418 (std 5.208923493446349)
+  ppm135: 244079769.37123755 (std 92253479.1339425)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12125
+Resampled rows: 206
+Last data timestamp used for persistence: 2026-01-17 04:00:00+00:00
+  pm25: 17.445482866043612 (std 39.5958936670083)
+  pm10: 19.786915887850466 (std 44.01814473958593)
+  co_ppm: 7.359606975821418 (std 5.208923493446349)
+  ppm135: 244079769.37123755 (std 92253479.1339425)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12133
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 5.0 (std 38.64933586003711)
+  pm10: 6.0 (std 42.966643694286006)
+  co_ppm: 6.388129552452568 (std 4.853780811544198)
+  ppm135: 255838.9 (std 85984587.06703722)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12396
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 12.49433962264151 (std 38.181315742821354)
+  pm10: 22.932075471698113 (std 42.0597651433092)
+  co_ppm: 6.234958469831307 (std 4.860208752032342)
+  ppm135: 1688198.4083018866 (std 85914226.37974198)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12396
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 12.49433962264151 (std 38.181315742821354)
+  pm10: 22.932075471698113 (std 42.0597651433092)
+  co_ppm: 6.234958469831307 (std 4.860208752032342)
+  ppm135: 1688198.4083018866 (std 85914226.37974198)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12410
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 11.992831541218639 (std 38.20864199357809)
+  pm10: 21.906810035842295 (std 42.097628088105374)
+  co_ppm: 6.215580835132045 (std 4.8610643330325916)
+  ppm135: 1603546.3519713262 (std 85918303.2889273)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12410
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 11.992831541218639 (std 38.20864199357809)
+  pm10: 21.906810035842295 (std 42.097628088105374)
+  co_ppm: 6.215580835132045 (std 4.8610643330325916)
+  ppm135: 1603546.3519713262 (std 85918303.2889273)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12445
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 11.95357142857143 (std 38.21080563531275)
+  pm10: 20.140983606557377 (std 42.16807320121692)
+  co_ppm: 6.20101978024811 (std 4.861713501429836)
+  ppm135: 1424928.922611465 (std 85926939.21309203)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12500
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 12.76 (std 38.16707519269565)
+  pm10: 20.473372781065088 (std 42.154308248181735)
+  co_ppm: 6.182833068971465 (std 4.86253184412273)
+  ppm135: 1212702.918699187 (std 85937259.26608361)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12500
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 12.76 (std 38.16707519269565)
+  pm10: 20.473372781065088 (std 42.154308248181735)
+  co_ppm: 6.182833068971465 (std 4.86253184412273)
+  ppm135: 1212702.918699187 (std 85937259.26608361)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12535
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 12.215873015873015 (std 38.196417377007286)
+  pm10: 19.153846153846153 (std 42.210328921417194)
+  co_ppm: 6.154994214913127 (std 4.863800699832534)
+  ppm135: 1107730.1188118812 (std 85942387.60395548)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12760
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 9.712530712530713 (std 38.34016689708089)
+  pm10: 13.122965641952984 (std 42.51285323301386)
+  co_ppm: 5.999540534736369 (std 4.87124557972361)
+  ppm135: 711861.2519872814 (std 85961868.77060215)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 12999
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 8.817307692307692 (std 38.39504471214995)
+  pm10: 11.861386138613861 (std 42.585686331924215)
+  co_ppm: 8535.357628124266 (std 3014.900507498538)
+  ppm135: 517459.3654734411 (std 85971517.31837285)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 13265
+Resampled rows: 207
+Last data timestamp used for persistence: 2026-01-17 05:00:00+00:00
+  pm25: 7.834384858044164 (std 38.457390410669795)
+  pm10: 10.501154734411086 (std 42.66787482533304)
+  co_ppm: 6535.491297526799 (std 2307.8421672812037)
+  ppm135: 396153.27164310956 (std 85977565.26924834)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 13531
+Resampled rows: 208
+Last data timestamp used for persistence: 2026-01-17 06:00:00+00:00
+  pm25: nan (std 38.30572086010233)
+  pm10: 1.0 (std 41.839405145078324)
+  co_ppm: 7.429880292911495 (std 1765.0162938294984)
+  ppm135: 910.9 (std 81065823.85237695)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 13797
+Resampled rows: 208
+Last data timestamp used for persistence: 2026-01-17 06:00:00+00:00
+  pm25: 1.7739130434782608 (std 37.61057682049984)
+  pm10: 2.022346368715084 (std 41.76678795720704)
+  co_ppm: 7.365397625740659 (std 1765.0189827743611)
+  ppm135: 873.6425373134329 (std 81065825.40703358)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 14062
+Resampled rows: 208
+Last data timestamp used for persistence: 2026-01-17 06:00:00+00:00
+  pm25: 1.547085201793722 (std 37.62626271180108)
+  pm10: 1.8773006134969326 (std 41.77697131769957)
+  co_ppm: 7.266698960628831 (std 1765.0230990347081)
+  ppm135: 847.1037523452158 (std 81065826.5144289)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+/home/qwerty/AirAware/forecast_multi.py:127: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 14320
+Last data timestamp used for persistence: 2026-01-17 06:00:00+00:00
+  pm25: 9.209726443768997 (std 37.156642017079534)
+  pm10: 12.171597633136095 (std 41.153875104729465)
+  co_ppm: 17382.20448182861 (std 5839.547325177198)
+  ppm135: 816.1922882427307 (std 81065827.80428609)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+/home/qwerty/AirAware/forecast_multi.py:127: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 14586
+Last data timestamp used for persistence: 2026-01-17 06:00:00+00:00
+  pm25: 11.122004357298476 (std 37.059107839842035)
+  pm10: 14.404934687953556 (std 41.04585696186805)
+  co_ppm: 13011.337223901483 (std 4471.042740775507)
+  ppm135: 723.7587511825923 (std 81065831.66131143)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+/home/qwerty/AirAware/forecast_multi.py:127: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 14852
+Last data timestamp used for persistence: 2026-01-17 06:00:00+00:00
+  pm25: 8.069111424541608 (std 37.21859499130641)
+  pm10: 11.162303664921465 (std 41.205907461414434)
+  co_ppm: 10397.380657744405 (std 3685.170908479121)
+  ppm135: 658.6643990929705 (std 81065834.37754641)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+/home/qwerty/AirAware/forecast_multi.py:127: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Resampling to freq='1H' (mean). Original rows: 15118
+Last data timestamp used for persistence: 2026-01-17 06:00:00+00:00
+  pm25: 7.096410256410256 (std 37.27364426976832)
+  pm10: 9.92137592137592 (std 41.27261049238092)
+  co_ppm: 8658.472861273605 (std 3187.0828847648218)
+  ppm135: 615.3637507866583 (std 81065836.1843843)
+Wrote forecast file: /home/qwerty/AirAware/forecast_all.csv
+Rows written: 24
+Done.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 06:00:00+00:00
+pm25: mean=6.565377532228361 std=37.30455529624142
+pm10: mean=8.980434782608695 std=41.32518673105463
+co_ppm: mean=7434.130381233429 std=2854.913490425764
+ppm135: mean=584.8800648298217 std=81065837.45640092
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 06:00:00+00:00
+pm25: mean=6.147651006711409 std=37.329295238833694
+pm10: mean=8.206205559146735 std=41.36973511428425
+co_ppm: mean=6513.4404135993245 std=2619.303793162373
+ppm135: mean=561.9559867486985 std=81065838.41297269
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 06:00:00+00:00
+pm25: mean=18.138157894736842 std=nan
+pm10: mean=29.125 std=nan
+co_ppm: mean=10.39806530591198 std=nan
+ppm135: mean=407.7703947368421 std=nan
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 06:00:00+00:00
+pm25: mean=9.47846889952153 std=nan
+pm10: mean=13.91866028708134 std=nan
+co_ppm: mean=10.955212525495346 std=nan
+ppm135: mean=411.3023923444976 std=nan
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 06:00:00+00:00
+pm25: mean=7.0109717868338555 std=nan
+pm10: mean=9.781487101669196 std=nan
+co_ppm: mean=9.976222490786627 std=nan
+ppm135: mean=412.0872807017544 std=nan
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 07:00:00+00:00
+pm25: mean=2.3333333333333335 std=2.6107863402430507
+pm10: mean=3.3333333333333335 std=3.23547515277946
+co_ppm: mean=6.053266611521372 std=2.051087110985084
+ppm135: mean=400.0 std=6.166821450227881
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 07:00:00+00:00
+pm25: mean=1.7975206611570247 std=2.9896631141846033
+pm10: mean=2.362264150943396 std=3.922124756648661
+co_ppm: mean=6.539106011074867 std=1.7075467769932073
+ppm135: mean=404.4070895522388 std=3.050538542543439
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 07:00:00+00:00
+pm25: mean=17.023622047244096 std=7.776816426951456
+pm10: mean=32.163841807909606 std=17.15077289464965
+co_ppm: mean=6.897994204024582 std=1.4537745020706778
+ppm135: mean=413.27078651685395 std=3.217041687518547
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 07:00:00+00:00
+pm25: mean=14.191626409017713 std=5.774293106870855
+pm10: mean=25.789865871833086 std=12.64369128713007
+co_ppm: mean=6.623231526162519 std=1.6480610548039167
+ppm135: mean=409.66793997271486 std=0.6694444645832832
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 07:00:00+00:00
+pm25: mean=14.191626409017713 std=5.774293106870855
+pm10: mean=25.789865871833086 std=12.64369128713007
+co_ppm: mean=6.623231526162519 std=1.6480610548039167
+ppm135: mean=409.66793997271486 std=0.6694444645832832
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 07:00:00+00:00
+pm25: mean=14.191626409017713 std=5.774293106870855
+pm10: mean=25.789865871833086 std=12.64369128713007
+co_ppm: mean=6.623231526162519 std=1.6480610548039167
+ppm135: mean=409.66793997271486 std=0.6694444645832832
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 10:00:00+00:00
+pm25: mean=121.60852713178295 std=64.50387811772065
+pm10: mean=131.5 std=66.79458188404506
+co_ppm: mean=10.090112570490893 std=1.7674066984871044
+ppm135: mean=330.3722627766796 std=45.510542907637436
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 10:00:00+00:00
+pm25: mean=118.20229007633588 std=62.54135393393185
+pm10: mean=128.07824427480915 std=64.83734624333646
+co_ppm: mean=8.939785559229877 std=1.3415683277793742
+ppm135: mean=164.03556013665914 std=141.54341261603207
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 11:00:00+00:00
+pm25: mean=111.33333333333333 std=60.003892140697985
+pm10: mean=118.66666666666667 std=61.345282262141474
+co_ppm: mean=7.24592178146068 std=1.0731671182182303
+ppm135: mean=2.5518279241850235 std=208.4313016960294
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 11:00:00+00:00
+pm25: mean=119.67164179104478 std=62.38821838601025
+pm10: mean=128.6007462686567 std=64.13484153181604
+co_ppm: mean=7.495403907077968 std=1.0352336672796283
+ppm135: mean=2.7878077235505483 std=208.34445042805464
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 11:00:00+00:00
+pm25: mean=123.42616822429906 std=63.521970978914155
+pm10: mean=133.01869158878506 std=65.45837537573502
+co_ppm: mean=7.455294880329005 std=1.040416959626737
+ppm135: mean=2.8199147962925597 std=208.3326359354381
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 11:00:00+00:00
+pm25: mean=125.15970149253731 std=64.05723979479379
+pm10: mean=134.73880597014926 std=65.98651121542635
+co_ppm: mean=7.436192721471032 std=1.043012037817566
+ppm135: mean=2.8229752178770657 std=208.3315098166513
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 11:00:00+00:00
+pm25: mean=125.15970149253731 std=64.05723979479379
+pm10: mean=134.73880597014926 std=65.98651121542635
+co_ppm: mean=7.436192721471032 std=1.043012037817566
+ppm135: mean=2.8229752178770657 std=208.3315098166513
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 11:00:00+00:00
+pm25: mean=125.15970149253731 std=64.05723979479379
+pm10: mean=134.73880597014926 std=65.98651121542635
+co_ppm: mean=7.436192721471032 std=1.043012037817566
+ppm135: mean=2.8229752178770657 std=208.3315098166513
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-17 11:00:00+00:00
+pm25: mean=125.15970149253731 std=64.05723979479379
+pm10: mean=134.73880597014926 std=65.98651121542635
+co_ppm: mean=7.436192721471032 std=1.043012037817566
+ppm135: mean=2.8229752178770657 std=208.3315098166513
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 02:00:00+00:00
+pm25: mean=20.323651452282157 std=59.02740359786044
+pm10: mean=22.70539419087137 std=61.504718205584744
+co_ppm: mean=7.165051815616461 std=0.9564041497691733
+ppm135: mean=3.0293340067982624 std=207.629765636131
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 02:00:00+00:00
+pm25: mean=25.791338582677167 std=58.23731031851451
+pm10: mean=34.789370078740156 std=59.718018796573126
+co_ppm: mean=7.634799341335566 std=0.9092712245390998
+ppm135: mean=3.2306121254772124 std=207.58523267692314
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 02:00:00+00:00
+pm25: mean=23.649870801033593 std=58.53586018067862
+pm10: mean=30.138242894056848 std=60.35472293481387
+co_ppm: mean=7.459639005812255 std=0.9215440472481198
+ppm135: mean=3.2149490612835803 std=207.5886970858076
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 02:00:00+00:00
+pm25: mean=22.26923076923077 std=58.735815214987674
+pm10: mean=27.67596153846154 std=60.71794022948544
+co_ppm: mean=7.477576341357701 std=0.9199882758201763
+ppm135: mean=3.324532307338067 std=207.5644628428145
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 02:00:00+00:00
+pm25: mean=21.169622205088665 std=58.89921406639619
+pm10: mean=26.009252120277562 std=60.97386009463729
+co_ppm: mean=7.343067613440831 std=0.9332730182462956
+ppm135: mean=3.3554202929434505 std=207.55763356995038
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 02:00:00+00:00
+pm25: mean=20.212315586914688 std=59.04443405546854
+pm10: mean=24.667735728030788 std=61.185665614728215
+co_ppm: mean=7.256648766137125 std=0.943734523275007
+ppm135: mean=3.5559517991371634 std=207.51331334560606
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 02:00:00+00:00
+pm25: mean=19.305753424657535 std=59.18448284645183
+pm10: mean=23.613150684931508 std=61.35577415288799
+co_ppm: mean=7.13242614625401 std=0.9612982557571729
+ppm135: mean=3.7020878651249847 std=207.481033716116
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=18.5 std=55.16421040167793
+pm10: mean=20.5 std=57.70013134578768
+co_ppm: mean=7.069030948050068 std=0.9054037741455291
+ppm135: mean=2.9719454678715924 std=200.19805806160403
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=18.097014925373134 std=55.210254797289345
+pm10: mean=19.30597014925373 std=57.85008851579647
+co_ppm: mean=6.897687105204388 std=0.9280748286248417
+ppm135: mean=3.2491264345582334 std=200.15562330588904
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=17.260299625468164 std=55.30729697335421
+pm10: mean=18.619850187265918 std=57.937937603262164
+co_ppm: mean=6.822919958264005 std=0.9394294776308637
+ppm135: mean=3.2195045399884807 std=200.1601556178815
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=15.8 std=55.481294208785734
+pm10: mean=17.9425 std=58.02585972532318
+co_ppm: mean=6.817614736079576 std=0.9402676045176687
+ppm135: mean=3.189128872237966 std=200.16480391345664
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=15.681349578256794 std=55.495688967448466
+pm10: mean=17.86785379568885 std=58.03562148456095
+co_ppm: mean=6.794081998302497 std=0.9440362775466026
+ppm135: mean=3.171315436400578 std=200.16753015624658
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=15.719429857464366 std=55.49106483860618
+pm10: mean=17.892723180795198 std=58.03236762819357
+co_ppm: mean=6.767832284990291 std=0.9483372284609498
+ppm135: mean=3.1576079890618565 std=200.16962815596645
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=15.694618272841051 std=55.4940772851056
+pm10: mean=17.80037546933667 std=58.0444582298237
+co_ppm: mean=6.751794754359852 std=0.951014793792022
+ppm135: mean=3.1472118064210233 std=200.17121943818825
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=14.99087982832618 std=55.580220947434924
+pm10: mean=17.086909871244636 std=58.13860785616958
+co_ppm: mean=6.72400117893051 std=0.9557435625803256
+ppm135: mean=3.134827911099936 std=200.17311506877346
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=14.073708920187794 std=55.69451505367486
+pm10: mean=16.069953051643193 std=58.27506006599883
+co_ppm: mean=6.681686523468769 std=0.963155049736353
+ppm135: mean=3.104942164092859 std=200.17769019894192
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=13.443471005423445 std=55.774374101643026
+pm10: mean=15.476011681268252 std=58.3559720553666
+co_ppm: mean=6.651038207437283 std=0.9686801338509993
+ppm135: mean=3.0825757500106543 std=200.18111463237344
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=12.974455296769346 std=55.83449963604708
+pm10: mean=14.978963185574756 std=58.42437178275104
+co_ppm: mean=6.633416106563776 std=0.9719156485864213
+ppm135: mean=3.0701855943336382 std=200.18301179428886
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 03:00:00+00:00
+pm25: mean=12.648224043715848 std=55.876669662126204
+pm10: mean=14.67827868852459 std=58.46605255367654
+co_ppm: mean=6.621037685441747 std=0.974213735771613
+ppm135: mean=3.061344745413272 std=200.1843655588616
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=15.0 std=52.56523629878787
+pm10: mean=18.0 std=55.175498194519434
+co_ppm: mean=6.526995367344379 std=0.9683781981435072
+ppm135: mean=3.0150521319598047 std=191.71114899871725
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:121: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(args.freq).mean()
+Loading CSV: /home/qwerty/AirAware/air_log.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=16.5 std=52.4298060011916
+pm10: mean=18.916666666666668 std=55.087856311242334
+co_ppm: mean=6.44326512128698 std=0.9811669954032021
+ppm135: mean=2.9559808407876313 std=191.71789882797788
+Forecast written: /home/qwerty/AirAware/forecast_all.csv
+Rows: 24
+Forecast complete.
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 07:00:00+00:00
+pm25: mean=26.72487388436166 std=3.8583807806761827
+pm10: mean=28.764454792394258 std=3.7879633102550185
+co_ppm: mean=4.945207698891443 std=0.5075170696371749
+ppm135: mean=1.542827352470477 std=0.5341502266790565
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=17.818181818181817 std=nan
+pm10: mean=18.772727272727273 std=nan
+co_ppm: mean=5.439270305719617 std=nan
+ppm135: mean=2.374564678940071 std=nan
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 07:00:00+00:00
+pm25: mean=26.732868757259002 std=3.8596471809819883
+pm10: mean=28.775842044134727 std=3.7898150668761366
+co_ppm: mean=4.944944303543938 std=0.5076077745939153
+ppm135: mean=1.543154853887547 std=0.5340390524220849
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=17.818181818181817 std=nan
+pm10: mean=18.772727272727273 std=nan
+co_ppm: mean=5.439270305719617 std=nan
+ppm135: mean=2.374564678940071 std=nan
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+pm25: mean=33.0 std=4.93881432999203
+pm10: mean=38.5 std=6.124527358001587
+co_ppm: mean=5.6028034285862685 std=0.44233712782210904
+ppm135: mean=2.26930672040461 std=0.44473349781534033
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=17.818181818181817 std=nan
+pm10: mean=18.772727272727273 std=nan
+co_ppm: mean=5.439270305719617 std=nan
+ppm135: mean=2.374564678940071 std=nan
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+pm25: mean=35.26865671641791 std=5.716373011362347
+pm10: mean=42.16417910447761 std=7.546107261875279
+co_ppm: mean=5.326666361899424 std=0.44305020419221375
+ppm135: mean=2.077919984386242 std=0.4390284463858991
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=17.818181818181817 std=nan
+pm10: mean=18.772727272727273 std=nan
+co_ppm: mean=5.439270305719617 std=nan
+ppm135: mean=2.374564678940071 std=nan
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:112: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+pm25: mean=35.3183520599251 std=5.7342347222168595
+pm10: mean=41.87640449438202 std=7.4312260612975525
+co_ppm: mean=5.275571249663827 std=0.4469388081661727
+ppm135: mean=2.033441487660726 std=0.4400822853618965
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+pm25: mean=17.818181818181817 std=nan
+pm10: mean=18.772727272727273 std=nan
+co_ppm: mean=5.439270305719617 std=nan
+ppm135: mean=2.374564678940071 std=nan
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-18 08:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 06:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-18 04:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 10:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 12:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 14:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 13:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 15:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 13:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 15:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 16:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 15:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 17:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 15:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 19:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 20:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 21:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 22:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-19 23:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-20 00:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-20 01:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-20 02:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-20 03:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Forecast base timestamp: 2026-01-19 18:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_laboratory.csv
+Rows: 24
+
+=== Forecast complete ===
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 91, in run_forecast_for_room
+    df = pd.read_csv(input_csv, parse_dates=["ts"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 626, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 19 fields in line 32365, saw 29
+
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 91, in run_forecast_for_room
+    df = pd.read_csv(input_csv, parse_dates=["ts"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 626, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 19 fields in line 32365, saw 29
+
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 91, in run_forecast_for_room
+    df = pd.read_csv(input_csv, parse_dates=["ts"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 626, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 19 fields in line 32365, saw 29
+
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 91, in run_forecast_for_room
+    df = pd.read_csv(input_csv, parse_dates=["ts"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 626, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 19 fields in line 32365, saw 29
+
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 91, in run_forecast_for_room
+    df = pd.read_csv(input_csv, parse_dates=["ts"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 626, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 19 fields in line 32365, saw 29
+
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-20 22:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 99, in run_forecast_for_room
+    df_r = df.resample(RESAMPLE_FREQ).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/generic.py", line 9834, in resample
+    return get_resampler(
+           ^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2044, in get_resampler
+    return tg._get_resampler(obj, kind=kind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2258, in _get_resampler
+    raise TypeError(
+TypeError: Only valid with DatetimeIndex, TimedeltaIndex or PeriodIndex, but got an instance of 'Index'
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-21 00:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 99, in run_forecast_for_room
+    df_r = df.resample(RESAMPLE_FREQ).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/generic.py", line 9834, in resample
+    return get_resampler(
+           ^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2044, in get_resampler
+    return tg._get_resampler(obj, kind=kind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2258, in _get_resampler
+    raise TypeError(
+TypeError: Only valid with DatetimeIndex, TimedeltaIndex or PeriodIndex, but got an instance of 'Index'
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-21 01:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 99, in run_forecast_for_room
+    df_r = df.resample(RESAMPLE_FREQ).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/generic.py", line 9834, in resample
+    return get_resampler(
+           ^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2044, in get_resampler
+    return tg._get_resampler(obj, kind=kind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2258, in _get_resampler
+    raise TypeError(
+TypeError: Only valid with DatetimeIndex, TimedeltaIndex or PeriodIndex, but got an instance of 'Index'
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-21 02:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 99, in run_forecast_for_room
+    df_r = df.resample(RESAMPLE_FREQ).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/generic.py", line 9834, in resample
+    return get_resampler(
+           ^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2044, in get_resampler
+    return tg._get_resampler(obj, kind=kind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2258, in _get_resampler
+    raise TypeError(
+TypeError: Only valid with DatetimeIndex, TimedeltaIndex or PeriodIndex, but got an instance of 'Index'
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+/home/qwerty/AirAware/forecast_multi.py:99: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  df_r = df.resample(RESAMPLE_FREQ).mean()
+=== AirAware Multi-Room Forecast Generator ===
+
+[INFO] Processing room: classroom
+Loading CSV: /home/qwerty/AirAware/air_log_classroom.csv
+Forecast base timestamp: 2026-01-21 02:00:00+00:00
+[OK] Forecast written: /home/qwerty/AirAware/forecast_classroom.csv
+Rows: 24
+
+[INFO] Processing room: laboratory
+Loading CSV: /home/qwerty/AirAware/air_log_laboratory.csv
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/forecast_multi.py", line 163, in <module>
+    main()
+  File "/home/qwerty/AirAware/forecast_multi.py", line 159, in main
+    run_forecast_for_room(room)
+  File "/home/qwerty/AirAware/forecast_multi.py", line 99, in run_forecast_for_room
+    df_r = df.resample(RESAMPLE_FREQ).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/generic.py", line 9834, in resample
+    return get_resampler(
+           ^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2044, in get_resampler
+    return tg._get_resampler(obj, kind=kind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/core/resample.py", line 2258, in _get_resampler
+    raise TypeError(
+TypeError: Only valid with DatetimeIndex, TimedeltaIndex or PeriodIndex, but got an instance of 'Index'

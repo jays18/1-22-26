@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirAware – 24-Hour Forecast</title>
+
+<style>
+:root{
+  --bg:#f6f8fb; --card:#fff; --border:#e6e8ee;
+  --text:#0f172a; --muted:#64748b; --brand:#2563eb;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto;
+  background:var(--bg);
+  color:var(--text)
+}
+.container{max-width:1200px;margin:32px auto;padding:0 20px}
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:20px;
+  margin-bottom:18px
+}
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px
+}
+.controls{
+  display:flex;
+  align-items:center;
+  gap:10px
+}
+select{
+  padding:6px 10px;
+  border-radius:8px;
+  border:1px solid var(--border);
+  font-weight:600
+}
+.btn{
+  background:var(--brand);
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  padding:8px 14px;
+  font-weight:600;
+  cursor:pointer
+}
+
+/* ===== Charts ===== */
+.charts{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px
+}
+@media(max-width:900px){
+  .charts{grid-template-columns:1fr}
+}
+.chart{
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:12px
+}
+.chart canvas{
+  width:100%;
+  height:180px
+}
+.chart .title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:6px
+}
+
+
+/* ===== Table ===== */
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px
+}
+th,td{
+  border-bottom:1px solid var(--border);
+  padding:10px;
+  text-align:center
+}
+th{
+  background:#f1f5f9;
+  font-weight:700
+}
+.good{color:#16a34a;font-weight:700}
+.moderate{color:#f59e0b;font-weight:700}
+.unhealthy{color:#dc2626;font-weight:700}
+</style>
+
+<script>
+/* ================= ROOM HANDLING ================= */
+let currentRoom = localStorage.getItem("airaware_room") || "classroom";
+
+function setRoom(room){
+  currentRoom = room;
+  localStorage.setItem("airaware_room", room);
+  document.getElementById("room_label").textContent =
+    room === "classroom" ? "Classroom" : "Laboratory";
+  loadForecast();
+}
+
+/* ================= THRESHOLDS ================= */
+const THRESHOLDS = {
+  pm25:{good:12,moderate:35},
+  pm10:{good:50,moderate:100},
+  co:{good:9,moderate:25},
+  co2:{good:3.5,moderate:6.0}
+};
+
+/* ================= BACKGROUND BANDS ================= */
+function drawBands(ctx,h,maxY,good,moderate){
+  const yGood=h-(good/maxY)*h;
+  const yMod=h-(moderate/maxY)*h;
+
+  ctx.fillStyle="rgba(22,163,74,0.12)";
+  ctx.fillRect(0,yGood,ctx.canvas.width,h-yGood);
+
+  ctx.fillStyle="rgba(245,158,11,0.12)";
+  ctx.fillRect(0,yMod,ctx.canvas.width,yGood-yMod);
+
+  ctx.fillStyle="rgba(220,38,38,0.12)";
+  ctx.fillRect(0,0,ctx.canvas.width,yMod);
+}
+
+/* ================= AUTO RANGE ================= */
+function autoRange(data,thr){
+  const vals=data.filter(v=>Number.isFinite(v));
+  if(!vals.length) return thr.moderate*1.5;
+  const max=Math.max(...vals,thr.moderate);
+  return max*1.25;
+}
+
+/* ================= DRAW CHART ================= */
+function drawChart(id,data,thr){
+  const c=document.getElementById(id);
+  if(!c) return;
+
+  const ctx=c.getContext("2d");
+  const w=c.width=c.clientWidth*devicePixelRatio;
+  const h=c.height=c.clientHeight*devicePixelRatio;
+  ctx.clearRect(0,0,w,h);
+
+  const maxY=autoRange(data,thr);
+  drawBands(ctx,h,maxY,thr.good,thr.moderate);
+
+  ctx.strokeStyle="#2563eb";
+  ctx.lineWidth=2*devicePixelRatio;
+  ctx.beginPath();
+
+  const step=w/(data.length-1||1);
+  data.forEach((v,i)=>{
+    if(!Number.isFinite(v)) return;
+    const x=i*step;
+    const y=h-(v/maxY)*h;
+    i?ctx.lineTo(x,y):ctx.moveTo(x,y);
+  });
+  ctx.stroke();
+}
+
+/* ================= LOAD FORECAST ================= */
+async function loadForecast(){
+  const r = await fetch(`/api/forecast?room=${currentRoom}`, {cache:"no-store"});
+  const j = await r.json();
+  if(!j.ok || !j.forecasts) return;
+
+  const f = j.forecasts.slice(0,24);
+
+  drawChart("c_pm25",f.map(x=>x.forecast_pm25),THRESHOLDS.pm25);
+  drawChart("c_pm10",f.map(x=>x.forecast_pm10),THRESHOLDS.pm10);
+  drawChart("c_co",f.map(x=>x.forecast_co_ppm),THRESHOLDS.co);
+  drawChart("c_co2",f.map(x=>x.forecast_co2_ppm),THRESHOLDS.co2);
+
+  const tbody=document.getElementById("rows");
+  tbody.innerHTML="";
+
+  f.forEach(x=>{
+    const tr=document.createElement("tr");
+    tr.innerHTML=`
+      <td>${new Date(x.ts).toLocaleString()}</td>
+
+      <td>${x.forecast_pm25.toFixed(1)}</td>
+      <td class="${x.state_pm25.toLowerCase()}">${x.state_pm25}</td>
+
+      <td>${x.forecast_pm10.toFixed(1)}</td>
+      <td class="${x.state_pm10.toLowerCase()}">${x.state_pm10}</td>
+
+      <td>${x.forecast_co_ppm.toFixed(1)}</td>
+      <td class="${x.state_co_ppm.toLowerCase()}">${x.state_co_ppm}</td>
+
+      <td>${x.forecast_co2_ppm.toFixed(1)}</td>
+      <td class="${x.state_co2_ppm.toLowerCase()}">${x.state_co2_ppm}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+document.addEventListener("DOMContentLoaded",()=>{
+  document.getElementById("room").value=currentRoom;
+  setRoom(currentRoom);
+});
+</script>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="card header">
+    <h2>24-Hour Indoor Air Quality Forecast</h2>
+
+    <div class="controls">
+      <strong id="room_label">Classroom</strong>
+      <select id="room" onchange="setRoom(this.value)">
+        <option value="classroom">Classroom</option>
+        <option value="laboratory">Laboratory</option>
+      </select>
+      <button class="btn" onclick="location.href='/'">← Back to Live</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Hourly Forecast Trends (Next 24 Hours)</h3>
+    <div class="charts">
+      <div class="chart"><div class="title"><span>PM₂.₅</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_pm25"></canvas></div>
+      <div class="chart"><div class="title"><span>PM₁₀</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_pm10"></canvas></div>
+      <div class="chart"><div class="title"><span>CO</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_co"></canvas></div>
+      <div class="chart"><div class="title"><span>CO₂</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_co2"></canvas></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Hourly Forecast Table (Next 24 Hours)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>PM2.5</th><th>Status</th>
+          <th>PM10</th><th>Status</th>
+          <th>CO (ppm)</th><th>Status</th>
+          <th>CO₂ (ppm)</th><th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,128 @@
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv (24 rows)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv (24 rows)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv (24 rows)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv (24 rows)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv (24 rows)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv (24 rows)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+Traceback (most recent call last):
+  File "/home/qwerty/AirAware/rf_forecast_generate.py", line 142, in <module>
+    main()
+  File "/home/qwerty/AirAware/rf_forecast_generate.py", line 138, in main
+    run_rf_forecast(room)
+  File "/home/qwerty/AirAware/rf_forecast_generate.py", line 73, in run_rf_forecast
+    df = pd.read_csv(input_csv)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 626, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/qwerty/airenv/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 19 fields in line 57713, saw 37
+
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv (24 rows)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv (24 rows)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest 24-Hour Forecast Generator ===
+
+[INFO] RF 24-HOUR Forecasting for room: classroom
+[OK] RF 24-hour forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv (24 rows)
+
+[INFO] RF 24-HOUR Forecasting for room: laboratory
+[WARN] Not enough hourly data (16 rows)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest 24-Hour Forecast Generator ===
+
+[INFO] RF 24-HOUR Forecasting for room: classroom
+[OK] RF 24-hour forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv (24 rows)
+
+[INFO] RF 24-HOUR Forecasting for room: laboratory
+[WARN] Not enough hourly data (16 rows)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+=== RF forecasting complete ===
+=== AirAware Random Forest Forecast Generator ===
+
+[INFO] RF Forecasting for room: classroom
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_classroom.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+[INFO] RF Forecasting for room: laboratory
+[OK] RF forecast saved: /home/qwerty/AirAware/forecast_rf_laboratory.csv
+Steps: 36 (10-min resolution, 6 hours)
+
+=== RF forecasting complete ===

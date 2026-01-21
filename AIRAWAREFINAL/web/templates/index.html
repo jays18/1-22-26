@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirAware – Live Dashboard</title>
+
+<style>
+:root{
+  --bg:#f6f8fb; --card:#fff; --border:#e6e8ee;
+  --text:#0f172a; --muted:#64748b; --brand:#2563eb;
+  --good:#16a34a; --mod:#f59e0b; --bad:#dc2626;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto;
+  background:var(--bg);color:var(--text)
+}
+.container{max-width:1200px;margin:32px auto;padding:0 20px}
+.card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:16px;padding:20px;margin-bottom:18px;
+  box-shadow:0 6px 16px rgba(0,0,0,.04)
+}
+.header{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;font-size:20px}
+.brand span{
+  background:#e0e7ff;color:#1e40af;width:32px;height:32px;
+  border-radius:50%;display:grid;place-items:center
+}
+.controls{display:flex;align-items:center;gap:10px}
+select{
+  padding:6px 10px;border-radius:8px;
+  border:1px solid var(--border);font-weight:600
+}
+.btn{
+  background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer
+}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kpi{border:1px solid var(--border);border-radius:14px;padding:14px}
+.kpi .label{font-size:13px;color:var(--muted)}
+.kpi .value{font-size:28px;font-weight:700}
+
+.badge{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.good{background:#dcfce7;color:#166534}
+.moderate{background:#fef3c7;color:#92400e}
+.unhealthy{background:#fee2e2;color:#991b1b}
+
+.alert-item{padding:8px 10px;border-radius:10px;margin-bottom:8px;font-weight:600}
+
+.charts{display:grid;gap:14px}
+.chart{border:1px solid var(--border);border-radius:14px;padding:12px}
+.chart canvas{width:100%;height:160px}
+.chart .title{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:6px}
+</style>
+
+<script>
+/* ================= ROOM ================= */
+let currentRoom = localStorage.getItem("airaware_room") || "classroom";
+let pollTimer=null;
+
+function setRoom(room){
+  currentRoom=room;
+  localStorage.setItem("airaware_room",room);
+  document.getElementById("room_label").textContent =
+    room==="classroom"?"Classroom":"Laboratory";
+  load();
+  if(pollTimer) clearInterval(pollTimer);
+  pollTimer=setInterval(load,5000);
+}
+
+/* ================= THRESHOLDS ================= */
+const THRESHOLDS={
+  pm25:{good:12,moderate:35},
+  pm10:{good:50,moderate:100},
+  co:{good:9,moderate:25},
+  co2:{good:3.5,moderate:6.0},
+  temp:{good:28,moderate:32},
+  hum:{good:60,moderate:80}
+};
+
+function classify(type,v){
+  const n=Number(v);
+  if(!Number.isFinite(n)) return ["—",""];
+  const t=THRESHOLDS[type];
+  if(n<=t.good) return ["Good","good"];
+  if(n<=t.moderate) return ["Moderate","moderate"];
+  return ["Unhealthy","unhealthy"];
+}
+
+/* ================= CHART ENGINE ================= */
+const MAX_POINTS=60;
+const buffers={pm25:[],pm10:[],co:[],co2:[]};
+
+function push(buf,v){
+  const n=Number(v);
+  buf.push(Number.isFinite(n)?n:null);
+  if(buf.length>MAX_POINTS) buf.shift();
+}
+
+/* ===== BACKGROUND BANDS ONLY (NO LABELS) ===== */
+function drawBands(ctx,h,maxY,good,moderate){
+  const yGood=h-(good/maxY)*h;
+  const yMod=h-(moderate/maxY)*h;
+
+  ctx.fillStyle="rgba(22,163,74,0.12)";
+  ctx.fillRect(0,yGood,ctx.canvas.width,h-yGood);
+
+  ctx.fillStyle="rgba(245,158,11,0.12)";
+  ctx.fillRect(0,yMod,ctx.canvas.width,yGood-yMod);
+
+  ctx.fillStyle="rgba(220,38,38,0.12)";
+  ctx.fillRect(0,0,ctx.canvas.width,yMod);
+}
+
+function draw(id,data,maxY,thr){
+  const c=document.getElementById(id);
+  if(!c) return;
+  const ctx=c.getContext("2d");
+  const w=c.width=c.clientWidth*devicePixelRatio;
+  const h=c.height=c.clientHeight*devicePixelRatio;
+  ctx.clearRect(0,0,w,h);
+
+  drawBands(ctx,h,maxY,thr.good,thr.moderate);
+
+  ctx.strokeStyle="#2563eb";
+  ctx.lineWidth=2;
+  ctx.beginPath();
+  const step=w/(data.length-1||1);
+  data.forEach((v,i)=>{
+    if(!Number.isFinite(v)) return;
+    const x=i*step;
+    const y=h-(v/maxY)*h;
+    i?ctx.lineTo(x,y):ctx.moveTo(x,y);
+  });
+  ctx.stroke();
+}
+
+/* ================= LOAD ================= */
+async function load(){
+  const r=await fetch(`/api/latest?room=${currentRoom}`,{cache:"no-store"});
+  const j=await r.json();
+  if(!j.ok||!j.data) return;
+  const d=j.data;
+
+  document.getElementById("ts").textContent=d.ts||"—";
+
+  update("pm25",d.pm25,"µg/m³","pm25");
+  update("pm10",d.pm10,"µg/m³","pm10");
+  update("co",d.co_ppm,"ppm","co");
+  update("co2",d.ppm135,"ppm","co2");
+  update("temp",d.tempC,"°C","temp");
+  update("hum",d.humidity,"%","hum");
+  update("press",d.pressure_hPa,"hPa",null);
+
+  push(buffers.pm25,d.pm25);
+  push(buffers.pm10,d.pm10);
+  push(buffers.co,d.co_ppm);
+  push(buffers.co2,d.ppm135);
+
+  draw("c_pm25",buffers.pm25,60,THRESHOLDS.pm25);
+  draw("c_pm10",buffers.pm10,150,THRESHOLDS.pm10);
+  draw("c_co",buffers.co,60,THRESHOLDS.co);
+  draw("c_co2",buffers.co2,10,THRESHOLDS.co2);
+
+  updateAlerts(d);
+}
+
+function update(id,val,unit,type){
+  const box=document.getElementById(id);
+  const n=Number(val);
+  box.querySelector(".value").textContent=Number.isFinite(n)?n.toFixed(1):"—";
+  box.querySelector(".unit").textContent=unit;
+  if(type){
+    const [t,c]=classify(type,n);
+    const b=box.querySelector(".badge");
+    b.textContent=t;
+    b.className="badge "+c;
+  }
+}
+
+function updateAlerts(d){
+  const list=document.getElementById("alert_list");
+  list.innerHTML="";
+  const sensors=[
+    ["PM2.5","pm25",d.pm25],
+    ["PM10","pm10",d.pm10],
+    ["CO","co",d.co_ppm],
+    ["CO₂","co2",d.ppm135],
+    ["Temperature","temp",d.tempC],
+    ["Humidity","hum",d.humidity],
+  ];
+  sensors.forEach(([n,t,v])=>{
+    const [txt,cls]=classify(t,v);
+    if(cls!=="good"){
+      const div=document.createElement("div");
+      div.className="alert-item "+cls;
+      div.textContent=`${n}: ${txt}`;
+      list.appendChild(div);
+    }
+  });
+  if(!list.children.length){
+    list.innerHTML="<div class='good'>All parameters are within safe indoor limits.</div>";
+  }
+}
+
+document.addEventListener("DOMContentLoaded",()=>{
+  document.getElementById("room").value=currentRoom;
+  setRoom(currentRoom);
+});
+</script>
+</head>
+
+<body>
+<div class="container">
+  <div class="card header">
+    <div class="brand"><span>🌊</span>AirAware</div>
+    <div class="controls">
+      <strong id="room_label">Classroom</strong>
+      <select id="room" onchange="setRoom(this.value)">
+        <option value="classroom">Classroom</option>
+        <option value="laboratory">Laboratory</option>
+      </select>
+      <span style="color:var(--muted)">Last update:</span>
+      <span id="ts">—</span>
+      <button class="btn" onclick="location.href='/forecast'">View Forecast →</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="card">
+        <h3>Current Air Quality</h3>
+        <div class="kpis">
+          <div class="kpi" id="pm25"><div class="label">PM₂.₅</div><div><span class="value">—</span> <span class="unit"></span></div><div class="badge"></div></div>
+          <div class="kpi" id="pm10"><div class="label">PM₁₀</div><div><span class="value">—</span> <span class="unit"></span></div><div class="badge"></div></div>
+          <div class="kpi" id="co"><div class="label">CO</div><div><span class="value">—</span> <span class="unit"></span></div><div class="badge"></div></div>
+          <div class="kpi" id="co2"><div class="label">CO₂ (eq)</div><div><span class="value">—</span> <span class="unit"></span></div><div class="badge"></div></div>
+          <div class="kpi" id="temp"><div class="label">Temperature</div><div><span class="value">—</span> <span class="unit"></span></div><div class="badge"></div></div>
+          <div class="kpi" id="hum"><div class="label">Humidity</div><div><span class="value">—</span> <span class="unit"></span></div><div class="badge"></div></div>
+          <div class="kpi" id="press"><div class="label">Pressure</div><div><span class="value">—</span> <span class="unit"></span></div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>ALERTS</h3>
+        <div id="alert_list"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Live Trends</h3>
+      <div class="charts">
+        <div class="chart"><div class="title"><span>PM₂.₅</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_pm25"></canvas></div>
+        <div class="chart"><div class="title"><span>PM₁₀</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_pm10"></canvas></div>
+        <div class="chart"><div class="title"><span>CO</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_co"></canvas></div>
+        <div class="chart"><div class="title"><span>CO₂</span><span>Good / Moderate / Unhealthy</span></div><canvas id="c_co2"></canvas></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

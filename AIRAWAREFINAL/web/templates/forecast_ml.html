@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirAware – ML Forecast (Random Forest)</title>
+
+<style>
+:root{
+  --bg:#f6f8fb; --card:#ffffff; --border:#e6e8ee;
+  --text:#0f172a; --muted:#64748b; --brand:#2563eb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui;background:var(--bg);color:var(--text)}
+.container{max-width:1100px;margin:32px auto;padding:0 20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin-bottom:18px}
+.header{display:flex;justify-content:space-between;align-items:center}
+.controls{display:flex;gap:10px}
+select,.btn{padding:6px 10px;border-radius:8px;border:1px solid var(--border);font-weight:600}
+.btn{background:var(--brand);color:#fff;border:none;cursor:pointer}
+
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.metric{border:1px solid var(--border);border-radius:14px;padding:14px;text-align:center}
+.metric .label{font-size:13px;color:var(--muted)}
+.metric .value{font-weight:700}
+
+/* charts */
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.charts{grid-template-columns:1fr}}
+.chart{border:1px solid var(--border);border-radius:14px;padding:12px}
+.chart canvas{width:100%;height:200px}
+.legend{font-size:11px;color:var(--muted);margin-top:6px}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border-bottom:1px solid var(--border);padding:8px;text-align:center}
+th{background:#f1f5f9}
+.good{color:#16a34a;font-weight:700}
+.moderate{color:#f59e0b;font-weight:700}
+.unhealthy{color:#dc2626;font-weight:700}
+</style>
+
+<script>
+let currentRoom = localStorage.getItem("airaware_room") || "classroom";
+
+/* thresholds */
+const TH = {
+  pm25:{g:15,m:35},
+  pm10:{g:50,m:100},
+  co:{g:9,m:25},
+  co2:{g:3.5,m:6}
+};
+function status(v,t){
+  if(v<=t.g) return ["Good","good"];
+  if(v<=t.m) return ["Moderate","moderate"];
+  return ["Unhealthy","unhealthy"];
+}
+
+/* metrics */
+async function loadMetrics(){
+  const r=await fetch(`/api/forecast_rf/metrics?room=${currentRoom}`,{cache:"no-store"});
+  const j=await r.json();
+  if(!j.ok) return;
+  show("m_pm25",j.metrics.pm25);
+  show("m_pm10",j.metrics.pm10);
+  show("m_co",j.metrics.co);
+  show("m_co2",j.metrics.co2);
+}
+function show(id,m){
+  document.getElementById(id).innerHTML=
+    `RMSE ${m.rmse.toFixed(2)}<br>MAE ${m.mae.toFixed(2)}<br>R² ${m.r2.toFixed(2)}`;
+}
+
+/* forecast */
+async function loadForecast(){
+  const r=await fetch(`/api/forecast_rf?room=${currentRoom}`,{cache:"no-store"});
+  const j=await r.json();
+  if(!j.ok) return;
+
+  const f=j.forecasts; // ← DO NOT SLICE
+  draw("c_pm25",f.map(x=>x.forecast_pm25),TH.pm25);
+  draw("c_pm10",f.map(x=>x.forecast_pm10),TH.pm10);
+  draw("c_co",f.map(x=>x.forecast_co_ppm),TH.co);
+  draw("c_co2",f.map(x=>x.forecast_co2_ppm),TH.co2);
+
+  const tb=document.getElementById("rows");
+  tb.innerHTML="";
+  f.forEach(x=>{
+    const [s25,c25]=status(x.forecast_pm25,TH.pm25);
+    const [s10,c10]=status(x.forecast_pm10,TH.pm10);
+    const [sco,cco]=status(x.forecast_co_ppm,TH.co);
+    const [s2,c2]=status(x.forecast_co2_ppm,TH.co2);
+    tb.innerHTML+=`
+    <tr>
+      <td>${new Date(x.ts).toLocaleString()}</td>
+      <td>${x.forecast_pm25.toFixed(1)}</td><td class="${c25}">${s25}</td>
+      <td>${x.forecast_pm10.toFixed(1)}</td><td class="${c10}">${s10}</td>
+      <td>${x.forecast_co_ppm.toFixed(1)}</td><td class="${cco}">${sco}</td>
+      <td>${x.forecast_co2_ppm.toFixed(1)}</td><td class="${c2}">${s2}</td>
+    </tr>`;
+  });
+}
+
+/* chart */
+function draw(id,data,t){
+  const c=document.getElementById(id),ctx=c.getContext("2d");
+  const w=c.width=c.clientWidth*devicePixelRatio;
+  const h=c.height=c.clientHeight*devicePixelRatio;
+  ctx.clearRect(0,0,w,h);
+  const max=Math.max(...data,t.m)*1.1;
+  const yg=h-(t.g/max)*h, ym=h-(t.m/max)*h;
+  ctx.fillStyle="rgba(22,163,74,.12)"; ctx.fillRect(0,yg,w,h-yg);
+  ctx.fillStyle="rgba(245,158,11,.12)"; ctx.fillRect(0,ym,w,yg-ym);
+  ctx.fillStyle="rgba(220,38,38,.12)"; ctx.fillRect(0,0,w,ym);
+  ctx.strokeStyle="#2563eb"; ctx.lineWidth=2*devicePixelRatio;
+  ctx.beginPath();
+  data.forEach((v,i)=>{
+    const x=i*(w/(data.length-1||1)),y=h-(v/max)*h;
+    i?ctx.lineTo(x,y):ctx.moveTo(x,y);
+  });
+  ctx.stroke();
+}
+
+document.addEventListener("DOMContentLoaded",()=>{
+  document.getElementById("room").value=currentRoom;
+  loadMetrics();
+  loadForecast();
+});
+</script>
+</head>
+
+<body>
+<div class="container">
+
+<div class="card header">
+<h2>Random Forest Air Quality Forecast</h2>
+<div class="controls">
+<select id="room" onchange="currentRoom=this.value;localStorage.setItem('airaware_room',this.value);loadMetrics();loadForecast()">
+<option value="classroom">Classroom</option>
+<option value="laboratory">Laboratory</option>
+</select>
+<button class="btn" onclick="location.href='/'">← Back</button>
+</div>
+</div>
+
+<div class="card">
+<h3>Model Performance (Training)</h3>
+<div class="metrics">
+<div class="metric"><div class="label">PM₂.₅</div><div class="value" id="m_pm25"></div></div>
+<div class="metric"><div class="label">PM₁₀</div><div class="value" id="m_pm10"></div></div>
+<div class="metric"><div class="label">CO</div><div class="value" id="m_co"></div></div>
+<div class="metric"><div class="label">CO₂</div><div class="value" id="m_co2"></div></div>
+</div>
+</div>
+
+<div class="card">
+<h3>Recursive 10-Minute Random Forest Forecast (6 Hours)</h3>
+<div class="charts">
+<div class="chart"><canvas id="c_pm25"></canvas><div class="legend">Each point = 10 minutes</div></div>
+<div class="chart"><canvas id="c_pm10"></canvas></div>
+<div class="chart"><canvas id="c_co"></canvas></div>
+<div class="chart"><canvas id="c_co2"></canvas></div>
+</div>
+</div>
+
+<div class="card">
+<h3>Forecast Table with Health States</h3>
+<table>
+<thead>
+<tr>
+<th rowspan="2">Time</th>
+<th colspan="2">PM2.5</th>
+<th colspan="2">PM10</th>
+<th colspan="2">CO</th>
+<th colspan="2">CO₂</th>
+</tr>
+<tr>
+<th>Value</th><th>Status</th>
+<th>Value</th><th>Status</th>
+<th>Value</th><th>Status</th>
+<th>Value</th><th>Status</th>
+</tr>
+</thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+
+</div>
+</body>
+</html>

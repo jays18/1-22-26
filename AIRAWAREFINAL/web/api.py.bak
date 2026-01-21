@@ -1,0 +1,65 @@
+# web/api.py
+"""
+Flask application (API + dashboard) derived from your original app.py.
+Serves / and /api/latest. Keeps header aliasing consistent with your frontend.
+"""
+import os
+from flask import Flask, jsonify, render_template
+from data.csv_logger import CSVLogger
+
+APP_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(APP_DIR)
+CSV_PATH = os.path.join(ROOT, "air_log.csv")
+csv_logger = CSVLogger(CSV_PATH)
+
+app = Flask(__name__, template_folder=os.path.join(APP_DIR, "templates"))
+
+ALIASES = {
+    "ts":"ts",
+    "v135_mcp":"v135_mcp","v135_ao":"v135_ao","rs135":"rs135","ratio135":"ratio135","norm135":"norm135",
+    "v7_mcp":"v7_mcp","v7_ao":"v7_ao","rs7":"rs7","ratio7":"ratio7","norm7":"norm7",
+    "ppm135":"ppm135","ppm135_CO2":"ppm135","co_ppm":"co_ppm",
+    "tempC":"tempC","temperature_C":"tempC",
+    "humidity":"humidity","humidity_%":"humidity",
+    "pressure_hPa":"pressure_hPa","pressure":"pressure_hPa",
+    "pm25":"pm25","pm2_5":"pm25","PM2_5":"pm25","PM2.5":"pm25",
+    "pm10":"pm10","PM10":"pm10"
+}
+
+def _coerce(name, val):
+    key = ALIASES.get(name)
+    if key is None:
+        return None, None
+    if key == "ts":
+        return key, val
+    try:
+        return key, float(val) if val not in (None, "") else None
+    except Exception:
+        return key, None
+
+@app.route("/")
+def index():
+    return render_template("index.html")
+
+@app.route("/api/latest")
+def api_latest():
+    last = csv_logger.latest()
+    if not last:
+        return jsonify(ok=False, error="no data"), 404
+    data = {}
+    for k,v in last.items():
+        key, value = _coerce(k.strip(), (v or "").strip())
+        if key:
+            data[key] = value
+    # defaults for missing fields (keeps frontend stable)
+    for k in ("norm135","norm7","ppm135","co_ppm","tempC","humidity","pressure_hPa","pm25","pm10"):
+        data.setdefault(k, None)
+    return jsonify(ok=True, data=data)
+
+@app.route("/api/forecast")
+def api_forecast():
+    """Placeholder endpoint for forecasts (no model by default)."""
+    return jsonify(ok=True, forecast=[])
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000, threaded=True)
